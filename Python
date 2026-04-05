@@ -1,0 +1,11 @@
+x=3
+y="Lama"
+print(x)
+print(y)
+ 
+codingal="codingal"
+print(codingal)
+
+Name=input("Enter Your Name: ")
+
+Print("\nHello",name, "\nWelcome to codingal")
